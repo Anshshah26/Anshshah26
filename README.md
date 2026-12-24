@@ -15,7 +15,7 @@
 
 Computer Science and Engineering graduate and software developer with a focus on **Artificial Intelligence, Machine Learning and Generative AI**. I enjoy turning LLM capabilities into usable applications, from natural language to SQL pipelines to the APIs and interfaces around them.
 
-**Open to:** Python Developer · Backend Developer · Frappe/ERPNext Developer · Cloud &amp; DevOps opportunities
+**Open to:** AI/ML Developer · RAG &amp; Prompt Engineering · Python Developer · Backend Developer · Frappe/ERPNext Developer · Cloud &amp; DevOps opportunities
 
 ## 💼 Experience
 
