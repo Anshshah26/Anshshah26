@@ -1,25 +1,23 @@
 <div align="center">
 
-# Ansh Shah
+<img src="./header.svg" alt="Ansh Shah, AI/ML and Generative AI Developer, L1 Software Developer at Meril" width="100%" />
 
-### AI/ML &amp; Generative AI Developer · L1 Software Developer at Meril
-
-Building LLM, RAG and data applications with Python, FastAPI and LangGraph
+**Building LLM, RAG and data applications with Python, FastAPI and LangGraph**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/anshshah25/)
-[![Email](https://img.shields.io/badge/Email-Contact-1F3A5F?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anshshah2534@gmail.com)
+[![Email](https://img.shields.io/badge/Email-Contact-C5221F?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anshshah2534@gmail.com)
 
 </div>
 
 ---
 
-## About Me
+## 👤 About Me
 
 Computer Science and Engineering graduate and software developer with a focus on **Artificial Intelligence, Machine Learning and Generative AI**. I enjoy turning LLM capabilities into usable applications, from natural language to SQL pipelines to the APIs and interfaces around them.
 
 **Open to:** Python Developer · Backend Developer · Frappe/ERPNext Developer · Cloud &amp; DevOps opportunities
 
-## Experience
+## 💼 Experience
 
 **L1 Software Developer**, Meril · *December 2026 – Present*
 - Working with the Frappe / ERPNext ecosystem
@@ -28,38 +26,38 @@ Computer Science and Engineering graduate and software developer with a focus on
 - Built **DataPilot AI**, a natural language database query application
 - Worked with RAG, LLMs, prompt engineering, LangGraph, Python, Streamlit and SQL
 
-## Technical Skills
+## 🛠️ Technical Skills
 
 **Languages**
 
-![Python](https://img.shields.io/badge/Python-0B2545?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-0B2545?style=flat-square)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)
 
 **AI / Generative AI**
 
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-134074?style=flat-square)
-![LLMs](https://img.shields.io/badge/LLMs-134074?style=flat-square)
-![RAG](https://img.shields.io/badge/RAG-134074?style=flat-square)
-![LangChain](https://img.shields.io/badge/LangChain-134074?style=flat-square&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-134074?style=flat-square)
-![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-134074?style=flat-square)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-7C3AED?style=flat-square)
+![LLMs](https://img.shields.io/badge/LLMs-6D28D9?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-5B21B6?style=flat-square)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-4C1D95?style=flat-square)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-9333EA?style=flat-square)
 
 **Frameworks &amp; Backend**
 
-![FastAPI](https://img.shields.io/badge/FastAPI-1F6FEB?style=flat-square&logo=fastapi&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-1F6FEB?style=flat-square&logo=streamlit&logoColor=white)
-![Frappe](https://img.shields.io/badge/Frappe-1F6FEB?style=flat-square&logo=frappe&logoColor=white)
-![ERPNext](https://img.shields.io/badge/ERPNext-1F6FEB?style=flat-square&logo=erpnext&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Frappe](https://img.shields.io/badge/Frappe-0089FF?style=flat-square&logo=frappe&logoColor=white)
+![ERPNext](https://img.shields.io/badge/ERPNext-2563EB?style=flat-square&logo=erpnext&logoColor=white)
 
 **Tools**
 
-![Git](https://img.shields.io/badge/Git-30475E?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-30475E?style=flat-square&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-30475E?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
 **Also used in projects:** React · TypeScript · Node.js · Express · MongoDB
 
-## Projects
+## 🚀 Projects
 
 ### [DataPilot AI](https://github.com/Anshshah26/DataPilot-AI)
 *Internship project · Natural language to SQL*
@@ -82,17 +80,17 @@ Generates personalised multi-day itineraries with cost breakdowns, using Google 
 
 `React` `Node.js` `Express` `MongoDB` `Gemini API` `Socket.IO`
 
-## Education
+## 🎓 Education
 
 **Bachelor of Technology, Computer Science and Engineering** · 2026
 [Drs. Kiran &amp; Pallavi Patel Global University (KPGU)](https://www.kpgu.ac.in/) · CGPA: **8.4**
 
-## Currently Learning
+## 📘 Currently Learning
 
 - LLM applications, advanced RAG and AI engineering
 - Cloud and DevOps: Linux, networking, AWS, Azure, Docker, Kubernetes and Terraform
 
-## GitHub Activity
+## 📊 GitHub Activity
 
 <div align="center">
 
